@@ -1,0 +1,12 @@
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\bin\Debug\net6.0\Framework.Domain.deps.json
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\bin\Debug\net6.0\Framework.Domain.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\bin\Debug\net6.0\Framework.Domain.pdb
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.AssemblyInfoInputs.cache
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.AssemblyInfo.cs
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.csproj.CoreCompileInputs.cache
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.sourcelink.json
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\refint\Framework.Domain.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\Framework.Domain.pdb
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\Framework.Domain\obj\Debug\net6.0\ref\Framework.Domain.dll

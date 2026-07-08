@@ -1,0 +1,16 @@
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\bin\Debug\net8.0\ProductCatalog.Domain.Contract.deps.json
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\bin\Debug\net8.0\ProductCatalog.Domain.Contract.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\bin\Debug\net8.0\ProductCatalog.Domain.Contract.pdb
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\bin\Debug\net8.0\Framework.Domain.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\bin\Debug\net8.0\Framework.Domain.pdb
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.csproj.AssemblyReference.cache
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.AssemblyInfoInputs.cache
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.AssemblyInfo.cs
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.csproj.CoreCompileInputs.cache
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.sourcelink.json
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductC.C52709F0.Up2Date
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\refint\ProductCatalog.Domain.Contract.dll
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ProductCatalog.Domain.Contract.pdb
+F:\Projects\ArchitectureClass\MSC_Group\ProductCatalog\ProductCatalog.Domain.Contract\obj\Debug\net8.0\ref\ProductCatalog.Domain.Contract.dll
